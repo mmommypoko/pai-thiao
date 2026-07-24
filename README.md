@@ -1,36 +1,151 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ✈️ Pai-Thiao
 
-## Getting Started
+A modern Travel Planner Web Application that helps users organize trips, manage budgets, and plan their journeys in one place.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+- 🔐 User Authentication (Login / Register)
+- 🗺️ Create, Edit and Delete Trips
+- 🔍 Search Trips
+- 📊 Dashboard Analytics
+- 💰 Budget Summary
+- 📈 Budget Chart
+- 👥 Manage Travel Members
+- 📝 Trip Notes
+- 📱 Responsive Design
+- ☁️ Cloud Database with Supabase
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+- Next.js 15 (App Router)
+- React
+- TypeScript
+- Tailwind CSS
+
+### Backend
+
+- Supabase Authentication
+- Supabase Database
+- Row Level Security (RLS)
+
+### Tools
+
+- Git
+- GitHub
+- Visual Studio Code
+
+---
+
+## 📂 Project Structure
+
+```
+pai-thiao
+│
+├── app
+├── components
+│   ├── dashboard
+│   ├── trip
+│   └── charts
+├── context
+├── hooks
+├── lib
+├── services
+├── types
+├── public
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+Clone repository
+
+```bash
+git clone https://github.com/yourusername/pai-thiao.git
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🔑 Environment Variables
 
-To learn more about Next.js, take a look at the following resources:
+Create a `.env.local`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```env
+NEXT_PUBLIC_SUPABASE_URL=YOUR_SUPABASE_URL
+NEXT_PUBLIC_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 📷 Current Pages
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Login
+- Register
+- Dashboard
+- Trip Planner
+- Create Trip
+- Edit Trip
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📊 Dashboard
+
+The dashboard includes
+
+- Total Trips
+- Total Budget
+- Favorite Trips
+- Budget Analytics
+- Budget Chart
+- Trip Search
+
+---
+
+## 📌 Future Improvements
+
+- ❤️ Favorite Trips
+- 📍 Google Maps Integration
+- 💱 Expense Tracking
+- 📅 Calendar View
+- 📤 Share Trip
+
+---
+
+## 👨‍💻 Developer
+
+**Paphatsara Phaenthong**
+
+Computer Engineering Student
+
+Kasetsart University
+
+---
+
+## ⭐ If you like this project
+
+Give this repository a ⭐ on GitHub.
