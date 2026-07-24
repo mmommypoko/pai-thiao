@@ -143,9 +143,3 @@ The dashboard includes
 Computer Engineering Student
 
 Kasetsart University
-
----
-
-## ⭐ If you like this project
-
-Give this repository a ⭐ on GitHub.
