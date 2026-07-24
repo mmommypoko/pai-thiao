@@ -6,16 +6,16 @@ A modern Travel Planner Web Application that helps users organize trips, manage 
 
 ## ✨ Features
 
-- 🔐 User Authentication (Login / Register)
-- 🗺️ Create, Edit and Delete Trips
-- 🔍 Search Trips
-- 📊 Dashboard Analytics
-- 💰 Budget Summary
-- 📈 Budget Chart
-- 👥 Manage Travel Members
-- 📝 Trip Notes
-- 📱 Responsive Design
-- ☁️ Cloud Database with Supabase
+- User Authentication (Login / Register)
+- Create, Edit and Delete Trips
+- Search Trips
+- Dashboard Analytics
+- Budget Summary
+- Budget Chart
+- Manage Travel Members
+- Trip Notes
+- Responsive Design
+- Cloud Database with Supabase
 
 ---
 
@@ -128,11 +128,11 @@ The dashboard includes
 
 ## 📌 Future Improvements
 
-- ❤️ Favorite Trips
-- 📍 Google Maps Integration
-- 💱 Expense Tracking
-- 📅 Calendar View
-- 📤 Share Trip
+- Favorite Trips
+- Google Maps Integration
+- Expense Tracking
+- Calendar View
+- Share Trip
 
 ---
 
